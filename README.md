@@ -1,7 +1,6 @@
 ![header](https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=chan99k's%20profile&fontSize=90)
 
-- 🌱 I’m currently in ... [f-lab-edu/learning-manager](https://github.com/f-lab-edu/learning-manager)
-
+- 🌱 I’m currently in ... 
 
 <a href="https://github.com/devxb/gitanimals">
   <img src="https://render.gitanimals.org/lines/chan99k?pet-id=1" width="1500" height="120"/>
