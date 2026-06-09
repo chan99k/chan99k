@@ -1,10 +1,14 @@
 ![header](https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=chan99k's%20profile&fontSize=90)
 
-- 🌱 I’m currently in ... 
+
 
 <a href="https://github.com/devxb/gitanimals">
-  <img src="https://render.gitanimals.org/lines/chan99k?pet-id=1" width="1500" height="120"/>
+  <img src="https://render.gitanimals.org/lines/chan99k?pet-id=1" width="858" height="120"/>
 </a>
+
+<br/>
+
+- 🌱 I’m currently in ...
 
 <br/>
 
@@ -25,5 +29,5 @@
 
 
 ### 📚 My github history
-[![chan99k's GitHub stats](https://github-readme-stats.vercel.app/api?username=chan99k)](https://github.com/anuraghazra/github-readme-stats)  [![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=kjkj5868)](https://solved.ac/kjkj5868)
+[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=kjkj5868)](https://solved.ac/kjkj5868)
 
