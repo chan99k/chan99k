@@ -1,7 +1,7 @@
 # 두 소비자(면접 시스템·2단계)가 던질 핵심 조회 목록
 
 Type: grilling
-Status: open
+Status: claimed
 Blocked by:
 
 ## Question
